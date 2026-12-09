@@ -15,7 +15,6 @@ An intelligent marketplace platform designed to connect students and faculty wit
 
 ## 🛠️ Tech Stack
 
-Fill in the technologies you used for this project.
 
 * **Frontend:** `[e.g., React, HTML/CSS, Typescript]`
 * **Backend:** `[e.g., Flask, Python, Node.js]`
